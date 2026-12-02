@@ -27,7 +27,7 @@ jobs:
           node --check motion.js
           python3 build_site.py
           test -s dist/index.html
-          test -s dist/assets/original-jpg-3.jpg
+          test -s dist/assets/original-jpg-2.jpg
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -134,3 +134,7 @@ The five older `original-mp4-*.mp4` files and their posters remain in the source
 ## December 2026 — Jo Fit Coach rebrand
 
 The homepage hero and social share preview now reference the archived original black-shirt portrait (`original-jpg-3.jpg`). The small coach portraits use the archived original smiling photograph (`original-jpg-2.jpg`). Other gallery, service and About imagery remains unchanged; the AI-assisted archive is retained. Brand text was updated on the public pages, while the repository name and existing social account URLs were retained. The historical performance measurements above do not describe this new hero asset.
+
+### December 2 — revised image and social labels
+
+The hero and Open Graph preview use the original smiling portrait (`original-jpg-2.jpg`, 480 × 600). The black-shirt portrait is used only for small coach avatars. The sport nutrition service card uses an original vector plate illustration instead of a coach photograph. All four social tiles display Jo Fit Coach; the original account links are unchanged. No additional media was fabricated or removed from the archive.

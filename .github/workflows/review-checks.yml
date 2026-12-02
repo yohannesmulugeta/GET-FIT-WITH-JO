@@ -39,7 +39,7 @@ jobs:
           python3 build_site.py
           test -s dist/index.html
           test -s dist/about.html
-          test -s dist/assets/original-jpg-3.jpg
+          test -s dist/assets/original-jpg-2.jpg
       - name: Browser-test the built site before merging
         run: |
           npm install --no-save --no-package-lock playwright-core@1.56.1
