@@ -1,6 +1,6 @@
-# Get Fit with JO — Fast, mobile-first coaching website
+# Jo Fit Coach — Fast, mobile-first coaching website
 
-Professional single-page website for Joseph Abraham / Get Fit with JO. Hosted using GitHub Pages.
+Professional single-page website for Joseph Abraham / Jo Fit Coach. Hosted using GitHub Pages.
 
 **Live:** https://yohannesmulugeta.github.io/GET-FIT-WITH-JO/
 
@@ -130,3 +130,7 @@ The five older `original-mp4-*.mp4` files and their posters remain in the source
 ## November 2026 — Josi videos with sound
 
 15 sound-enabled CapCut exports were compressed from 841.8 MB to 132.9 MB. Eleven distinct videos now replace the old remote clips in the local gallery; four alternate exports are disabled in `videos.json`. H.264 MP4s, AAC audio, fast startup and WebP covers are included. Videos load only when played, and the initial gallery offers a button to reveal more clips. Full-quality input copies and compression logs in `video-inbox/` are ignored by Git. See [VIDEO_UPDATE.md](VIDEO_UPDATE.md) for the clip selection and validation.
+
+## December 2026 — Jo Fit Coach rebrand
+
+The homepage hero and social share preview now reference the archived original black-shirt portrait (`original-jpg-3.jpg`). The small coach portraits use the archived original smiling photograph (`original-jpg-2.jpg`). Other gallery, service and About imagery remains unchanged; the AI-assisted archive is retained. Brand text was updated on the public pages, while the repository name and existing social account URLs were retained. The historical performance measurements above do not describe this new hero asset.

@@ -1,4 +1,4 @@
-// Read-only production smoke test for Get Fit with JO; never sends forms or payments.
+// Read-only production smoke test for Jo Fit Coach; never sends forms or payments.
 // Usage: SITE_URL=https://jofitcoach.com/ CHROME_PATH=/usr/bin/google-chrome-stable node tests/browser-smoke.mjs
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright-core';
@@ -24,7 +24,8 @@ try {
   await page.waitForSelector('#consultation');
   // A cached older release can pass interaction checks while showing retired photos.
   check('Latest real-photo hero is deployed',
-    await page.locator('.hero-portrait').getAttribute('src') === 'assets/joseph-hero-v3-fast.webp');
+    await page.locator('.hero-portrait').getAttribute('src') === 'assets/original-jpg-3.jpg');
+  check('Jo Fit Coach branding is displayed', (await page.title()).includes('Jo Fit Coach') && (await page.locator('.site-header .brand').innerText()).includes('JO FIT COACH'));
   check('Retired illustrative photo labels are absent',
     await page.locator('img[alt*="AI-assisted"],img[alt*="Illustrative"],img[alt*="illustrative"]').count() === 0);
   check('Current social profiles are deployed',
