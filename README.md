@@ -137,4 +137,5 @@ The homepage hero and social share preview now reference the archived original b
 
 ### December 2 — revised image and social labels
 
-The hero and Open Graph preview use the original smiling portrait (`original-jpg-2.jpg`, 480 × 600). The black-shirt portrait is used only for small coach avatars. The sport nutrition service card uses an original vector plate illustration instead of a coach photograph. All four social tiles display Jo Fit Coach; the original account links are unchanged. No additional media was fabricated or removed from the archive.
+The hero and Open Graph preview use the original smiling portrait (`original-jpg-2.jpg`, 480 × 600). The black-shirt portrait is used only for small coach avatars. The sport nutrition service card uses the existing photograph of Joseph training with a kettlebell, as requested. All four social tiles display Jo Fit Coach; the original account links are unchanged. No additional media was fabricated or removed from the archive.
+

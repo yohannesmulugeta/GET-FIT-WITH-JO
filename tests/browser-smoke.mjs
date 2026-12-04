@@ -24,12 +24,12 @@ try {
   await page.waitForSelector('#consultation');
   // A cached older release can pass interaction checks while showing retired photos.
   check('Latest real-photo hero is deployed',
-    await page.locator('.hero-portrait').getAttribute('src') === 'assets/original-jpg-2.jpg');
+    await page.locator('.hero-portrait').getAttribute('src') === 'assets/jo-hero-kettlebell-desktop.webp');
   check('Jo Fit Coach branding is displayed', (await page.title()).includes('Jo Fit Coach') && (await page.locator('.site-header .brand').innerText()).includes('JO FIT COACH'));
   check('Retired illustrative photo labels are absent',
     await page.locator('img[alt*="AI-assisted"],img[alt*="Illustrative"],img[alt*="illustrative"]').count() === 0);
   check('Social display names are consistently branded', (await page.locator('.social-tile small').allTextContents()).every(t => t.trim() === 'Jo Fit Coach ↗') && await page.locator('.social-tile').count() === 4);
-  check('Nutrition card uses the new graphic', await page.locator('img[src="assets/nutrition-coaching.svg"]').count() === 1);
+  check('Nutrition card uses Josephs existing training photograph', await page.locator('.program-card').filter({has: page.getByRole('heading', {name: 'Sport Nutrition Coaching', exact: true})}).locator('img[src="assets/joseph-nutrition-fast.webp"]').count() === 1);
   check('Current social profiles are deployed',
     await page.locator('a[href="https://www.instagram.com/jofitcoach"]').count() === 1 &&
     await page.locator('a[href="https://www.linkedin.com/in/joseph-abraham-7b00b2191"]').count() === 1);
@@ -103,4 +103,5 @@ try {
 } finally {
   await browser.close();
 }
+
 

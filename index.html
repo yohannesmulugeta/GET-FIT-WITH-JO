@@ -14,7 +14,8 @@
   <meta property="og:image:alt" content="Smiling portrait of personal trainer Joseph Abraham">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/getfit-favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/original-jpg-2.jpg" as="image" type="image/jpeg" fetchpriority="high">
+  <link rel="preload" href="assets/jo-hero-kettlebell-desktop.webp" as="image" type="image/webp" media="(min-width: 701px)" fetchpriority="high">
+  <link rel="preload" href="assets/jo-hero-kettlebell-mobile.webp" as="image" type="image/webp" media="(max-width: 700px)" fetchpriority="high">
   <style id="site-css">
 :root{
   --navy:#12213B;--deep:#0A1526;--orange:#FF6A3D;--teal:#17A398;
@@ -295,6 +296,22 @@ a{color:inherit;text-decoration:none}img,video{display:block;max-width:100%}butt
   .site-header .menu-toggle{margin-left:auto;flex:0 0 44px;position:relative;z-index:3}
   #site-nav .mobile-book-link{display:block;color:var(--orange);font-weight:800}
 }
+
+
+/* Full-pose hero: retain the overhead kettlebell and shoes at every breakpoint. */
+.hero--training-photo .hero-layout{min-height:0;padding-block:48px 44px;align-items:center;column-gap:clamp(34px,6vw,88px)}
+.hero--training-photo .hero-content{padding-bottom:0}
+.hero--training-photo .hero-visual{width:min(100%,400px);height:auto;padding:0;margin:0 0 0 auto;min-width:0;transform:none}
+.hero--training-photo .hero-photo-frame{height:auto;aspect-ratio:960/1438;border-radius:110px 20px 20px 20px;border:1px solid rgba(255,106,61,.3);background:#151b20;box-shadow:0 24px 64px rgba(0,0,0,.18)}
+.hero--training-photo .hero-photo-frame>picture{height:auto}
+.hero--training-photo .hero-portrait{display:block;width:100%;height:auto;object-fit:contain;object-position:center;transform:none}
+.hero--training-photo .hero-photo-frame:hover .hero-portrait{transform:none}
+.hero--training-photo .hero-photo-frame::after{background:linear-gradient(180deg,rgba(10,21,38,.03),transparent 35%,rgba(10,21,38,.1))}
+.hero-photo-caption{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:14px;color:#B8C5D1;font-size:14px;line-height:1.6}
+.hero-photo-caption>span:last-child{color:#F59476;letter-spacing:.09em;font-size:12px;white-space:nowrap;font-weight:700}
+@media(max-width:900px) and (min-width:701px){.hero--training-photo .hero-layout{column-gap:26px;padding-block:40px}.hero-photo-caption{flex-direction:column;align-items:flex-start;gap:2px}}
+@media(max-width:700px){.hero--training-photo .hero-layout{padding-block:40px 32px;gap:32px;align-items:stretch}.hero--training-photo .hero-visual{width:min(100%,390px);height:auto;margin:0 auto}.hero--training-photo .hero-photo-frame{border-radius:74px 16px 16px 16px}.hero-photo-caption{font-size:13px;gap:10px}.hero-photo-caption>span:last-child{font-size:11px}}
+
 </style>
   <script src="script.js" defer></script>
   <script src="motion.js" defer></script>
@@ -312,7 +329,7 @@ a{color:inherit;text-decoration:none}img,video{display:block;max-width:100%}butt
   </header>
 
   <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
+    <section class="hero hero--training-photo" aria-labelledby="hero-title">
       <div class="hero-noise" aria-hidden="true"></div>
       <div class="container hero-layout">
         <div class="hero-content">
@@ -331,10 +348,9 @@ a{color:inherit;text-decoration:none}img,video{display:block;max-width:100%}butt
         </div>
         <div class="hero-visual">
           <div class="hero-photo-frame">
-            <picture><img class="hero-portrait" src="assets/original-jpg-2.jpg" alt="Smiling portrait of coach Joseph Abraham" fetchpriority="high" decoding="async" width="480" height="600"></picture>
-            <div class="hero-floating-label"><span class="label-mark" aria-hidden="true">✳</span><span>Real people.<strong>Personal plans.</strong></span></div>
+            <picture><source media="(max-width: 700px)" type="image/webp" srcset="assets/jo-hero-kettlebell-mobile.webp"><img class="hero-portrait" src="assets/jo-hero-kettlebell-desktop.webp" alt="Joseph Abraham holding a kettlebell overhead in a controlled kneeling lunge in the gym" fetchpriority="high" decoding="async" width="960" height="1438"></picture>
           </div>
-          <span class="visual-outline" aria-hidden="true"></span>
+          <p class="hero-photo-caption"><span>Strength. Control. Consistency.</span><span>TRAIN WITH JO</span></p>
         </div>
       </div>
       <div class="container hero-trust">
@@ -385,7 +401,7 @@ a{color:inherit;text-decoration:none}img,video{display:block;max-width:100%}butt
             <div class="program-body"><span class="program-type">ONLINE · WORLDWIDE</span><h3>Online Personal Training</h3><p>Remote coaching, personalized programming and progress follow-ups wherever you live. Train at home or in your preferred facility.</p><a href="https://wa.me/251986890425?text=Hello%20Joseph%2C%20I%27m%20interested%20in%20online%20personal%20training." target="_blank" rel="noopener noreferrer">Ask about online training <span aria-hidden="true">↗</span></a></div>
           </article>
           <article class="program-card">
-            <div class="program-image"><img src="assets/nutrition-coaching.svg" loading="lazy" width="640" height="480" decoding="async" alt="Stylized plate and balanced nutrition symbols"><span class="program-number">03</span></div>
+            <div class="program-image"><img src="assets/joseph-nutrition-fast.webp" loading="lazy" width="640" height="480" decoding="async" alt="Joseph Abraham training with a kettlebell in the gym"><span class="program-number">03</span></div>
             <div class="program-body"><span class="program-type">SPORT NUTRITION · HABITS</span><h3>Sport Nutrition Coaching</h3><p>Personalized eating and nutrition guidance that works alongside your training objectives, preferences and daily routines.</p><a href="https://wa.me/251986890425?text=Hello%20Joseph%2C%20I%27m%20interested%20in%20sport%20nutrition%20coaching." target="_blank" rel="noopener noreferrer">Ask about nutrition coaching <span aria-hidden="true">↗</span></a></div>
           </article>
         </div>
@@ -570,3 +586,4 @@ a{color:inherit;text-decoration:none}img,video{display:block;max-width:100%}butt
   <footer class="site-footer"><div class="container footer-top"><a href="#top" class="brand">JO FIT <span>COACH<span class="brand-dot">.</span></span></a><p>Move with purpose. Train for life. <a href="about.html" class="footer-about-link">Meet Joseph →</a></p><a href="#top" class="back-to-top">Back to top ↑</a></div><div class="container footer-bottom"><p>© <span id="copyright-year">2026</span> Jo Fit Coach. All rights reserved.</p><p><a href="#social">Follow along →</a></p><p>Personal training · Addis Ababa & online</p></div></footer>
 <div class="jo-mobile-actions"><a href="tel:+251986890425">Call 0986 890 425</a><a href="https://wa.me/251986890425" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></div></body>
 </html>
+
