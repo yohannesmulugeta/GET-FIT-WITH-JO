@@ -296,3 +296,14 @@ a{color:inherit;text-decoration:none}img,video{display:block;max-width:100%}butt
 /* Center the site credit between the two footer columns. */
 .footer-bottom .footer-credit{text-align:center}
 @media(min-width:511px){.footer-bottom.footer-bottom--credited{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:start}.footer-bottom--credited>p:last-child{text-align:right}}
+
+
+/* Original photographs: retain the full photographed content in service and gallery cards. */
+.program-image--coaching img,.jo-gallery-image--original img{object-fit:contain;object-position:center;background:var(--deep)}
+.about-image-main--original{height:auto;aspect-ratio:610/978}
+.about-image-main--original img{height:auto;display:block}
+.about-page-image--original{height:auto;aspect-ratio:610/978;max-width:430px;justify-self:end;width:100%}
+.about-page-image--original img{height:auto;display:block}
+.results-photo--assessment{height:auto;aspect-ratio:611/905}
+.results-photo--assessment img{height:auto;display:block}
+@media(max-width:700px){.about-page-image--original{justify-self:center;margin-inline:auto}}

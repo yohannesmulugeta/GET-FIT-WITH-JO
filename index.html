@@ -316,6 +316,17 @@ a{color:inherit;text-decoration:none}img,video{display:block;max-width:100%}butt
 .footer-bottom .footer-credit{text-align:center}
 @media(min-width:511px){.footer-bottom.footer-bottom--credited{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:start}.footer-bottom--credited>p:last-child{text-align:right}}
 
+
+/* Original photographs: retain the full photographed content in service and gallery cards. */
+.program-image--coaching img,.jo-gallery-image--original img{object-fit:contain;object-position:center;background:var(--deep)}
+.about-image-main--original{height:auto;aspect-ratio:610/978}
+.about-image-main--original img{height:auto;display:block}
+.about-page-image--original{height:auto;aspect-ratio:610/978;max-width:430px;justify-self:end;width:100%}
+.about-page-image--original img{height:auto;display:block}
+.results-photo--assessment{height:auto;aspect-ratio:611/905}
+.results-photo--assessment img{height:auto;display:block}
+@media(max-width:700px){.about-page-image--original{justify-self:center;margin-inline:auto}}
+
 </style>
   <script src="script.js" defer></script>
   <script src="motion.js" defer></script>
@@ -371,7 +382,7 @@ a{color:inherit;text-decoration:none}img,video{display:block;max-width:100%}butt
     <section class="section about-section" id="about" aria-labelledby="about-title">
       <div class="container about-layout">
         <div class="about-visual">
-          <div class="about-image-main"><img src="assets/joseph-about-fast.webp" loading="lazy" alt="Joseph Abraham smiling in athletic wear inside the training studio" width="550" height="690" decoding="async"></div>
+          <div class="about-image-main about-image-main--original"><img src="assets/jo-original-ropes.webp" srcset="assets/jo-original-ropes-mobile.webp 400w, assets/jo-original-ropes.webp 610w" sizes="(max-width: 450px) calc(100vw - 40px), (max-width: 900px) 45vw, 430px" width="610" height="978" loading="lazy" decoding="async" alt="Joseph Abraham holding battle ropes in the gym"></div>
           <div class="about-image-inset"><img src="assets/joseph-inset-fast.webp" loading="lazy" alt="Full-length gym portrait of Joseph Abraham standing ready to coach" width="340" height="440" decoding="async"></div>
           <div class="about-image-caption"><span class="small-cross">✳</span> MOVE WELL. LIVE WELL.</div>
         </div>
@@ -397,7 +408,7 @@ a{color:inherit;text-decoration:none}img,video{display:block;max-width:100%}butt
         </div>
         <div class="program-cards">
           <article class="program-card">
-            <div class="program-image"><img src="assets/joseph-strength-fast.webp" loading="lazy" width="640" height="480" decoding="async" alt="Joseph performing a single-arm overhead kettlebell lunge in the gym"><span class="program-number">01</span></div>
+            <div class="program-image program-image--coaching"><img src="assets/jo-original-coaching.webp" srcset="assets/jo-original-coaching-mobile.webp 400w, assets/jo-original-coaching.webp 605w" sizes="(max-width: 450px) calc(100vw - 40px), (max-width: 900px) 45vw, 430px" width="605" height="810" loading="lazy" decoding="async" alt="Joseph Abraham coaching a client through a forearm plank in the gym"><span class="program-number">01</span></div>
             <div class="program-body"><span class="program-type">IN PERSON · ADDIS ABABA</span><h3>Private Personal Training</h3><p>One-on-one, home-to-home coaching in Addis Ababa. Structured 60-minute sessions adapted to your goals, schedule and ability.</p><a href="https://wa.me/251986890425?text=Hello%20Joseph%2C%20I%27m%20interested%20in%20private%20personal%20training." target="_blank" rel="noopener noreferrer">Ask about private training <span aria-hidden="true">↗</span></a></div>
           </article>
           <article class="program-card">
@@ -457,7 +468,7 @@ a{color:inherit;text-decoration:none}img,video{display:block;max-width:100%}butt
         </div>
         </div><h3 class="jo-gallery-moments">More training moments</h3><div class="jo-gallery-grid">
       <figure class="jo-gallery-card" data-image-slot="gallery-01">
-        <div class="jo-gallery-image"><img src="assets/joseph-gallery-01-fast.webp" loading="lazy" decoding="async" width="640" height="720" alt="Joseph performing an overhead kettlebell lunge in the gym"><span class="jo-gallery-index">01 / STRENGTH</span></div>
+        <div class="jo-gallery-image jo-gallery-image--original"><img src="assets/jo-original-barbell.webp" srcset="assets/jo-original-barbell-mobile.webp 400w, assets/jo-original-barbell.webp 605w" sizes="(max-width: 450px) calc(100vw - 40px), (max-width: 900px) 45vw, 430px" width="605" height="690" loading="lazy" decoding="async" alt="Joseph Abraham seated on a gym bench performing a barbell curl"><span class="jo-gallery-index">01 / STRENGTH</span></div>
         <figcaption><strong>Train with intention.</strong><span>Build strength through focused movement.</span></figcaption>
       </figure>
       <figure class="jo-gallery-card" data-image-slot="gallery-02">
@@ -491,8 +502,8 @@ a{color:inherit;text-decoration:none}img,video{display:block;max-width:100%}butt
           <p class="results-disclaimer">Story shared from Joseph’s coaching experience. Individual experiences and outcomes vary; full client testimonials are published only with permission.</p>
         </div>
         <aside class="results-aside">
-          <div class="results-photo"><img src="assets/videos/13-josi-social-media-4-1.webp" width="540" height="960" loading="lazy" decoding="async" alt="Joseph coaching a client during a bench press"></div>
-          <div class="results-aside-caption"><span class="eyebrow">ACTUAL TRAINING FOOTAGE</span><strong>See personal coaching in action.</strong><a href="#gallery">Watch the coaching videos ↗</a></div>
+          <div class="results-photo results-photo--assessment"><img src="assets/jo-original-assessment.webp" srcset="assets/jo-original-assessment-mobile.webp 400w, assets/jo-original-assessment.webp 611w" sizes="(max-width: 450px) calc(100vw - 40px), (max-width: 900px) 45vw, 430px" width="611" height="905" loading="lazy" decoding="async" alt="Joseph Abraham standing beside a client using a tall body assessment scale"></div>
+          <div class="results-aside-caption"><span class="eyebrow">FITNESS ASSESSMENT</span><strong>Check in. Track your progress.</strong><a href="#gallery">Watch the coaching videos ↗</a></div>
         </aside>
       </div>
     </section>
@@ -590,4 +601,5 @@ a{color:inherit;text-decoration:none}img,video{display:block;max-width:100%}butt
   <footer class="site-footer"><div class="container footer-top"><a href="#top" class="brand">JO FIT <span>COACH<span class="brand-dot">.</span></span></a><p>Move with purpose. Train for life. <a href="about.html" class="footer-about-link">Meet Joseph →</a></p><a href="#top" class="back-to-top">Back to top ↑</a></div><div class="container footer-bottom footer-bottom--credited"><p>© <span id="copyright-year">2026</span> Jo Fit Coach. All rights reserved.</p><p class="footer-credit">Powered by <a href="https://admakidigital.com/" target="_blank" rel="nofollow noopener noreferrer">ADMAKI Digital</a></p><p>Personal training · Addis Ababa & online</p></div></footer>
 <div class="jo-mobile-actions"><a href="tel:+251986890425">Call 0986 890 425</a><a href="https://wa.me/251986890425" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></div></body>
 </html>
+
 

@@ -308,6 +308,17 @@ a{color:inherit;text-decoration:none}img,video{display:block;max-width:100%}butt
 .footer-bottom .footer-credit{text-align:center}
 @media(min-width:511px){.footer-bottom.footer-bottom--credited{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:start}.footer-bottom--credited>p:last-child{text-align:right}}
 
+
+/* Original photographs: retain the full photographed content in service and gallery cards. */
+.program-image--coaching img,.jo-gallery-image--original img{object-fit:contain;object-position:center;background:var(--deep)}
+.about-image-main--original{height:auto;aspect-ratio:610/978}
+.about-image-main--original img{height:auto;display:block}
+.about-page-image--original{height:auto;aspect-ratio:610/978;max-width:430px;justify-self:end;width:100%}
+.about-page-image--original img{height:auto;display:block}
+.results-photo--assessment{height:auto;aspect-ratio:611/905}
+.results-photo--assessment img{height:auto;display:block}
+@media(max-width:700px){.about-page-image--original{justify-self:center;margin-inline:auto}}
+
 </style>
   <script src="script.js" defer></script>
   <script src="motion.js" defer></script><title>About Joseph Abraham | Jo Fit Coach</title>
@@ -327,7 +338,7 @@ a{color:inherit;text-decoration:none}img,video{display:block;max-width:100%}butt
       <div class="about-credential-grid"><div><strong>BSc</strong><span>Sport Science</span></div><div><strong>14 years</strong><span>Sport science &amp; fitness experience</span></div><div><strong>4 years</strong><span>Personal training &amp; nutrition coaching</span></div></div>
       <div style="margin-top:25px"><a class="button button-orange" href="index.html#consultation">Work with Joseph <span aria-hidden="true">↗</span></a></div>
       </div>
-      <div class="about-page-image"><img src="assets/joseph-fullbody-fast.webp" width="550" height="690" alt="Full-length gym portrait of coach Joseph Abraham with arms crossed" fetchpriority="high"></div>
+      <div class="about-page-image about-page-image--original"><img src="assets/jo-original-ropes.webp" srcset="assets/jo-original-ropes-mobile.webp 400w, assets/jo-original-ropes.webp 610w" sizes="(max-width: 450px) calc(100vw - 40px), (max-width: 900px) 45vw, 430px" width="610" height="978" fetchpriority="high" decoding="async" alt="Joseph Abraham holding battle ropes in the gym"></div>
     </div></section>
     <section class="section story-section" aria-labelledby="story-title"><div class="container story-layout">
       <div><p class="eyebrow teal-eyebrow">THE STORY BEHIND JO FIT COACH</p><h2 class="section-title" id="story-title">From family inspiration <span>to purposeful coaching.</span></h2>
@@ -354,4 +365,5 @@ a{color:inherit;text-decoration:none}img,video{display:block;max-width:100%}butt
   </main>
   <footer class="site-footer"><div class="container footer-top"><a class="brand" href="index.html#top">JO FIT <span>COACH<span class="brand-dot">.</span></span></a><p>Move with purpose. Train for life.</p><a class="back-to-top" href="#top">Back to top ↑</a></div><div class="container footer-bottom footer-bottom--credited"><p>© <span id="copyright-year">2026</span> Jo Fit Coach. All rights reserved.</p><p class="footer-credit">Powered by <a href="https://admakidigital.com/" target="_blank" rel="nofollow noopener noreferrer">ADMAKI Digital</a></p><p>Personal training · Addis Ababa &amp; online</p></div></footer>
 <div class="jo-mobile-actions"><a href="tel:+251986890425">Call 0986 890 425</a><a href="https://wa.me/251986890425" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></div></body></html>
+
 

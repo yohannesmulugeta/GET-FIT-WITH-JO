@@ -139,3 +139,8 @@ The homepage hero and social share preview now reference the archived original b
 
 The hero and Open Graph preview use the original smiling portrait (`original-jpg-2.jpg`, 480 × 600). The black-shirt portrait is used only for small coach avatars. The sport nutrition service card uses the existing photograph of Joseph training with a kettlebell, as requested. All four social tiles display Jo Fit Coach; the original account links are unchanged. No additional media was fabricated or removed from the archive.
 
+
+
+## December 4 - Original coaching photographs
+
+Four user-supplied original photographs are used for the training gallery (barbell curl), private personal training (plank coaching), About portraits (battle ropes), and client progress (fitness assessment). The `jo-original-*` WebP assets are direct resized exports from the originals, with 400-pixel variants. No image generation or retouching was used for these assets. The assessment caption describes the activity without attributing any testimonial or results to the person pictured.
