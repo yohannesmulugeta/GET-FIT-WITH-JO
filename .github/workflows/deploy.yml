@@ -27,10 +27,13 @@ jobs:
           node --check motion.js
           python3 build_site.py
           test -s dist/index.html
-          test -s dist/assets/original-jpg-2.jpg
+          test -s dist/assets/jo-hero-kettlebell-desktop.webp
+          test -s dist/assets/jo-hero-kettlebell-mobile.webp
+          test -s dist/assets/joseph-nutrition-fast.webp
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
       - id: deployment
         uses: actions/deploy-pages@v4
+
